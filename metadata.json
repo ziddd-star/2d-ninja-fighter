@@ -1,0 +1,6 @@
+{
+  "name": "2D Mobile Fighting Game",
+  "description": "Lightweight offline 2D ninja fighting game with touch controls, AI opponent, combos, specials, and health bars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
